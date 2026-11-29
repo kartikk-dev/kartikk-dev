@@ -1,42 +1,132 @@
-# Hi, I'm Kartik 👋
 
-**Freelance Web Developer**
+<div align="center">
 
-I build modern, responsive websites with a focus on clean design, smooth interactions and a good experience across desktop and mobile.
+# KARTIK VERMA
 
-I work mainly with **HTML, CSS and JavaScript**, and handle projects from development through deployment.
+### Full Stack Engineer · Freelance Web Developer
 
-## What I Can Build
+Building modern web applications with clean architecture, thoughtful UI and reliable functionality.
 
-* Business websites
-* Personal & portfolio websites
-* Landing pages
-* Responsive UI/UX
-* Interactive websites
-* Frontend web applications
-* Website deployment & hosting
+**[GitHub](https://github.com/kartikk-dev)**
 
-## Skills & Tools
-
-**Frontend:** HTML5 · CSS3 · JavaScript
-**Development:** Git · GitHub · VS Code
-**Deployment:** GitHub Pages
-
-## What I Focus On
-
-* Clean and responsive layouts
-* Simple, user-friendly interfaces
-* Interactive and functional websites
-* Mobile-friendly design
-* Clean, maintainable code
-* Reliable deployment
-
-## Freelance Work
-
-I'm open to freelance web development projects and collaborations.
-
-If you need a website for a business, personal brand, project or idea, **feel free to get in touch.**
+</div>
 
 ---
 
-*Currently building, learning and adding more projects to my portfolio.*
+<table>
+<tr>
+<td width="65%" valign="top">
+
+## Developer Profile
+
+I am a self-taught Full Stack Engineer interested in building useful digital products, modern web applications and interactive user experiences.
+
+I enjoy working across the development process, from interface design and frontend engineering to backend logic, databases and deployment.
+
+### What I Build
+
+- Full Stack Web Applications
+- Business and Portfolio Websites
+- Responsive Interfaces
+- Interactive Web Experiences
+- API Integrations
+- Database-driven Applications
+
+</td>
+<td width="35%" valign="top">
+
+## Development Focus
+
+```text
+DESIGN
+  |
+  v
+FRONTEND
+  |
+  v
+BACKEND
+  |
+  v
+DATABASE
+  |
+  v
+DEPLOYMENT
+```
+
+**Approach**
+
+Clean code  
+Scalable structure  
+Responsive UI  
+Reliable systems
+
+</td>
+</tr>
+</table>
+
+---
+
+## Technology Stack
+
+**Frontend**
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
+</p>
+
+**Backend & Database**
+
+<p>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+</p>
+
+**Tools & Deployment**
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
+</p>
+
+---
+
+## Engineering Principles
+
+| Area | Priority |
+|:--|:--|
+| Architecture | Maintainable and modular code |
+| UI/UX | Consistent and responsive interfaces |
+| Performance | Efficient rendering and loading |
+| Security | Responsible data handling |
+| Development | Practical, scalable solutions |
+| Deployment | Stable production releases |
+
+---
+
+## Current Focus
+
+- Building full-stack applications.
+- Improving backend and database engineering.
+- Exploring AI-powered applications.
+- Developing better software architecture.
+- Building projects for real-world use.
+
+---
+
+<div align="center">
+
+### BUILD · LEARN · SHIP
+
+*Always working on something worth building.*
+
+</div>
