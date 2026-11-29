@@ -63,42 +63,50 @@ Full Stack Engineering · AI Integration · Product Development
 
 ## Technology Stack
 
-<h2>Featured Projects</h2>
 
-<table>
+<h2>Featured Repositories</h2>
+
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/kartikk-dev/KartikVerma">KartikVerma</a>
-      </h3>
+      <h3><a href="https://github.com/kartikk-dev/KartikVerma">KartikVerma ↗</a></h3>
       <p>Personal portfolio website built with Astro.</p>
       <strong>Astro</strong>
     </td>
     <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/kartikk-dev/urbancart">UrbanCart</a>
-      </h3>
-      <p>Diwali-themed e-commerce storefront with cart and checkout functionality.</p>
+      <h3><a href="https://github.com/kartikk-dev/urbancart">UrbanCart ↗</a></h3>
+      <p>Diwali-themed e-commerce storefront with cart and checkout.</p>
       <strong>HTML · CSS · JavaScript</strong>
     </td>
   </tr>
+
   <tr>
     <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/kartikk-dev/LiveWeatherDashboard">LiveWeatherDashboard</a>
-      </h3>
-      <p>Weather dashboard using Fetch API and Open-Meteo.</p>
+      <h3><a href="https://github.com/kartikk-dev/LiveWeatherDashboard">LiveWeatherDashboard ↗</a></h3>
+      <p>Weather dashboard using Open-Meteo API.</p>
       <strong>JavaScript · REST API</strong>
     </td>
     <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/kartikk-dev/daymark-interactive-todo-list">Daymark Todo List</a>
-      </h3>
-      <p>Interactive task management application with LocalStorage persistence.</p>
+      <h3><a href="https://github.com/kartikk-dev/daymark-interactive-todo-list">Daymark Todo List ↗</a></h3>
+      <p>Interactive task manager with LocalStorage persistence.</p>
       <strong>HTML · CSS · JavaScript</strong>
     </td>
   </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kartikk-dev/ResponsiveProductPricingCards">Responsive Pricing Cards ↗</a></h3>
+      <p>Responsive pricing page with interactive subscription plans.</p>
+      <strong>HTML · CSS · JavaScript</strong>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kartikk-dev/kartikk-dev">GitHub Profile ↗</a></h3>
+      <p>Developer profile, technical information and project overview.</p>
+      <strong>Markdown · GitHub</strong>
+    </td>
+  </tr>
 </table>
+
 
 **Frontend**
 
