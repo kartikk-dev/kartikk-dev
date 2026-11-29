@@ -1,6 +1,16 @@
 
 <div align="center">
 
+<div align="center">
+  <img
+    src="./banner.png"
+    alt="Kartik Verma"
+    width="100%"
+  />
+</div>
+
+<br/>
+
 # KARTIK VERMA
 
 ### Full Stack Engineer · Freelance Web Developer
