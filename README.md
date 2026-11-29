@@ -63,6 +63,43 @@ Full Stack Engineering · AI Integration · Product Development
 
 ## Technology Stack
 
+<h2>Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/kartikk-dev/KartikVerma">KartikVerma</a>
+      </h3>
+      <p>Personal portfolio website built with Astro.</p>
+      <strong>Astro</strong>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/kartikk-dev/urbancart">UrbanCart</a>
+      </h3>
+      <p>Diwali-themed e-commerce storefront with cart and checkout functionality.</p>
+      <strong>HTML · CSS · JavaScript</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/kartikk-dev/LiveWeatherDashboard">LiveWeatherDashboard</a>
+      </h3>
+      <p>Weather dashboard using Fetch API and Open-Meteo.</p>
+      <strong>JavaScript · REST API</strong>
+    </td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/kartikk-dev/daymark-interactive-todo-list">Daymark Todo List</a>
+      </h3>
+      <p>Interactive task management application with LocalStorage persistence.</p>
+      <strong>HTML · CSS · JavaScript</strong>
+    </td>
+  </tr>
+</table>
+
 **Frontend**
 
 <p>
