@@ -3,9 +3,9 @@
 
 <div align="center">
   <img
-    src="./banner.png"
-    alt="Kartik Verma"
+    src="./kartik-github-banner.gif"
     width="100%"
+    alt="Kartik Verma | Full Stack Engineer"
   />
 </div>
 
