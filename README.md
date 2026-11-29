@@ -10,11 +10,6 @@
 </div>
 
 <br/>
-
-# KARTIK VERMA
-
-### Full Stack Engineer · Freelance Web Developer
-
 Building modern web applications with clean architecture, thoughtful UI and reliable functionality.
 
 **[GitHub](https://github.com/kartikk-dev)**
