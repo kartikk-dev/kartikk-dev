@@ -35,34 +35,24 @@ I enjoy working across the development process, from interface design and fronte
 </td>
 <td width="35%" valign="top">
 
+
 ## Development Focus
 
-```text
-DESIGN
-  |
-  v
-FRONTEND
-  |
-  v
-BACKEND
-  |
-  v
-DATABASE
-  |
-  v
-DEPLOYMENT
-```
+**My Workflow**
 
-**Approach**
+Design → Frontend → Backend → Database → Deployment
 
-Clean code  
-Scalable structure  
-Responsive UI  
-Reliable systems
+**Engineering Principles**
 
-</td>
-</tr>
-</table>
+- Modular and maintainable code
+- Responsive user interfaces
+- Efficient application performance
+- Secure backend development
+- Reliable deployment
+
+**Current Direction**
+
+Full Stack Engineering · AI Integration · Product Development
 
 ---
 
