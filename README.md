@@ -1,26 +1,21 @@
 
 <div align="center">
 
-<div align="center">
-  <img
-    src="./kartik-github-banner.gif"
-    width="100%"
-    alt="Kartik Verma | Full Stack Engineer"
-  />
-</div>
+<img src="./kartik-github-banner.gif" width="100%" alt="Kartik Verma | Full Stack Engineer" />
 
-<br/>
+<br />
+
+# KARTIK VERMA
+
+### Full Stack Engineer
+
 Building modern web applications with clean architecture, thoughtful UI and reliable functionality.
 
-**[GitHub](https://github.com/kartikk-dev)**
+**[GitHub Profile](https://github.com/kartikk-dev)**
 
 </div>
 
 ---
-
-<table>
-<tr>
-<td width="65%" valign="top">
 
 ## Developer Profile
 
@@ -32,22 +27,20 @@ I enjoy working across the development process, from interface design and fronte
 
 - Full Stack Web Applications
 - Business and Portfolio Websites
-- Responsive Interfaces
+- Responsive User Interfaces
 - Interactive Web Experiences
 - API Integrations
 - Database-driven Applications
 
-</td>
-<td width="35%" valign="top">
-
+---
 
 ## Development Focus
 
-**My Workflow**
+### My Workflow
 
 Design → Frontend → Backend → Database → Deployment
 
-**Engineering Principles**
+### Engineering Principles
 
 - Modular and maintainable code
 - Responsive user interfaces
@@ -55,7 +48,7 @@ Design → Frontend → Backend → Database → Deployment
 - Secure backend development
 - Reliable deployment
 
-**Current Direction**
+### Current Direction
 
 Full Stack Engineering · AI Integration · Product Development
 
@@ -63,8 +56,39 @@ Full Stack Engineering · AI Integration · Product Development
 
 ## Technology Stack
 
+### Frontend
 
-<h2>Featured Repositories</h2>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
+</p>
+
+### Backend & Database
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+</p>
+
+### Tools & Deployment
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
+</p>
+
+---
+
+## Featured Repositories
 
 <table width="100%">
   <tr>
@@ -75,15 +99,14 @@ Full Stack Engineering · AI Integration · Product Development
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/kartikk-dev/urbancart">UrbanCart ↗</a></h3>
-      <p>Diwali-themed e-commerce storefront with cart and checkout.</p>
+      <p>Diwali-themed e-commerce storefront with cart and checkout functionality.</p>
       <strong>HTML · CSS · JavaScript</strong>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/kartikk-dev/LiveWeatherDashboard">LiveWeatherDashboard ↗</a></h3>
-      <p>Weather dashboard using Open-Meteo API.</p>
+      <p>Weather dashboard using Fetch API and Open-Meteo.</p>
       <strong>JavaScript · REST API</strong>
     </td>
     <td width="50%" valign="top">
@@ -92,7 +115,6 @@ Full Stack Engineering · AI Integration · Product Development
       <strong>HTML · CSS · JavaScript</strong>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/kartikk-dev/ResponsiveProductPricingCards">Responsive Pricing Cards ↗</a></h3>
@@ -106,37 +128,6 @@ Full Stack Engineering · AI Integration · Product Development
     </td>
   </tr>
 </table>
-
-
-**Frontend**
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
-</p>
-
-**Backend & Database**
-
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-</p>
-
-**Tools & Deployment**
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
-</p>
 
 ---
 
