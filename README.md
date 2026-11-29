@@ -19,7 +19,7 @@ Building modern web applications with clean architecture, thoughtful UI and reli
 
 ## Developer Profile
 
-I am a self-taught Full Stack Engineer interested in building useful digital products, modern web applications and interactive user experiences.
+I am a Full Stack Engineer interested in building useful digital products, modern web applications and interactive user experiences.
 
 I enjoy working across the development process, from interface design and frontend engineering to backend logic, databases and deployment.
 
